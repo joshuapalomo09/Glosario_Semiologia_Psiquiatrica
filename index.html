@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glosario de Semiología Psiquiátrica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-icon">🧠</div>
+                    <div class="logo-text">
+                        <h1>Glosario de Semiología Psiquiátrica</h1>
+                        <h2 class="subtitle">320 Conceptos y Definiciones</h2>
+                        <p class="subtitle">Maria Paula Ruiz Gonzales</p>                        
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTROLES DE BÚSQUEDA Y FILTRADO -->
+        <section class="controls-section">
+            <div class="search-container">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="Buscar concepto o palabra clave..."
+                        autocomplete="off"
+                    >
+                    <span class="search-icon">🔍</span>
+                </div>
+                <div class="clear-btn" id="clearSearch" title="Limpiar búsqueda">✕</div>
+            </div>
+
+            <!-- FILTROS -->
+            <div class="filters-container">
+                <!-- Filtro Alfabético -->
+                <div class="filter-group">
+                    <h3 class="filter-title">Alfabético</h3>
+                    <div class="alphabet-buttons">
+                        <button class="alpha-btn" data-filter="all">TODO</button>
+                        <button class="alpha-btn" data-filter="A">A</button>
+                        <button class="alpha-btn" data-filter="B">B</button>
+                        <button class="alpha-btn" data-filter="C">C</button>
+                        <button class="alpha-btn" data-filter="D">D</button>
+                        <button class="alpha-btn" data-filter="E">E</button>
+                        <button class="alpha-btn" data-filter="F">F</button>
+                        <button class="alpha-btn" data-filter="G">G</button>
+                        <button class="alpha-btn" data-filter="H">H</button>
+                        <button class="alpha-btn" data-filter="I">I</button>
+                        <button class="alpha-btn" data-filter="J">J</button>
+                        <button class="alpha-btn" data-filter="K">K</button>
+                        <button class="alpha-btn" data-filter="L">L</button>
+                        <button class="alpha-btn" data-filter="M">M</button>
+                        <button class="alpha-btn" data-filter="N">N</button>
+                        <button class="alpha-btn" data-filter="O">O</button>
+                        <button class="alpha-btn" data-filter="P">P</button>
+                        <button class="alpha-btn" data-filter="Q">Q</button>
+                        <button class="alpha-btn" data-filter="R">R</button>
+                        <button class="alpha-btn" data-filter="S">S</button>
+                        <button class="alpha-btn" data-filter="T">T</button>
+                        <button class="alpha-btn" data-filter="U">U</button>
+                        <button class="alpha-btn" data-filter="V">V</button>
+                        <button class="alpha-btn" data-filter="W">W</button>
+                        <button class="alpha-btn" data-filter="X">X</button>
+                        <button class="alpha-btn" data-filter="Y">Y</button>
+                        <button class="alpha-btn" data-filter="Z">Z</button>
+                    </div>
+                </div>
+
+                <!-- Filtro por Tema -->
+                <div class="filter-group">
+                    <h3 class="filter-title">Filtrar por Tema</h3>
+                    <div class="category-buttons">
+                        <button class="category-btn active" data-category="all">Todos los Temas</button>
+                        <button class="category-btn" data-category="1">Fundamentos y Evaluación Clínica</button>
+                        <button class="category-btn" data-category="2">Alteraciones del Pensamiento</button>
+                        <button class="category-btn" data-category="3">Alteraciones del Afecto</button>
+                        <button class="category-btn" data-category="4">Trastornos del Lenguaje</button>
+                        <button class="category-btn" data-category="5">Alteraciones Perceptivas</button>
+                        <button class="category-btn" data-category="6">Trastornos del Comportamiento</button>
+                        <button class="category-btn" data-category="7">Alteraciones Neurológicas</button>
+                        <button class="category-btn" data-category="8">Trastornos de la Memoria</button>
+                        <button class="category-btn" data-category="9">Trastornos Específicos</button>
+                        <button class="category-btn" data-category="10">Farmacología Psiquiátrica</button>
+                        <button class="category-btn" data-category="11">Trastornos de Ansiedad y Fobias</button>
+                        <button class="category-btn" data-category="12">Mecanismos de Defensa</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTADOR DE RESULTADOS -->
+            <div class="results-info">
+                <span id="resultCount">Mostrando: <strong>320</strong> conceptos</span>
+            </div>
+        </section>
+
+        <!-- CONTENEDOR DE CONCEPTOS -->
+        <section class="glossary-container">
+            <div id="glossaryContent" class="glossary-grid">
+                <!-- Los conceptos se cargarán aquí con JavaScript -->
+            </div>
+        </section>
+
+        <!-- MENSAJE SIN RESULTADOS -->
+        <div id="noResults" class="no-results hidden">
+            <div class="no-results-content">
+                <span class="no-results-icon">🔍</span>
+                <h3>No se encontraron resultados</h3>
+                <p>Intenta con otros términos o ajusta los filtros</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTÓN FLOTANTE PARA VOLVER AL INICIO -->
+    <button id="scrollTopBtn" class="scroll-top" title="Volver al inicio">
+        ↑
+    </button>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
